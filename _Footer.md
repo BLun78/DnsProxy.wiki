@@ -1,0 +1,1 @@
+Apache Licens 2.0 - Bjoern Lundstroem - 2020
