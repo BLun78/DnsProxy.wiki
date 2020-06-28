@@ -1,1 +1,1 @@
-Apache Licens 2.0 - Bjoern Lundstroem - 2020
+Apache Licens 2.0 - Bjoern Lundstroem - 2020 - https://github.com/BLun78/DnsProxy
