@@ -12,3 +12,9 @@ Please consider that if the administrator of your network has not connected a pu
     - DNS client
     - DNS over HTTPS client (DoH)
     - read AWS VpcEndpoints for Hybrid Cloud (including ApiGateway endpoints)
+    - PowerShell (planed)
+
+## Requirement
+- Windows 10 mit .Net Core 3.1 - 64 Bit 
+- Linux mit .Net Core 3.1 - 64 Bit 
+- MacOs mit .Net Core 3.1 - 64 Bit 
