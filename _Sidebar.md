@@ -1,5 +1,5 @@
 * [Home](https://github.com/BLun78/DnsProxy/wiki/)
-* [Release Notes](https://github.com/BLun78/DnsProxy/wiki/ReleasNotes/)
+* [Release Notes](https://github.com/BLun78/DnsProxy/wiki/ReleaseNotes/)
 * [Plugins](https://github.com/BLun78/DnsProxy/wiki/Plugins/)
     * [DNS](https://github.com/BLun78/DnsProxy/wiki/PluginDNS/)
     * [DOH](https://github.com/BLun78/DnsProxy/wiki/PluginDOH/)
